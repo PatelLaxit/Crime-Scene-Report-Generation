@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🕵️ Crime Scene Observation System
 
 Crime Scene Observation System is a web-based application built with Django that helps law enforcement teams record, manage, and review crime scenes and related evidence. It provides a centralized platform to store case details, track investigations, and generate reports, making the crime documentation process faster, more accurate, and accessible.
@@ -17,3 +18,6 @@ Crime Scene Observation System is a web-based application built with Django that
 - **Frontend**: HTML5, CSS3, Bootstrap (or Django templates)
 - **Database**: SQLite (default), can be upgraded to PostgreSQL
 - **Version Control**: Git & GitHub
+=======
+# Crime-Scene-Report-Generation
+>>>>>>> 3703ab05da49e623416503e49e206421b20de466
